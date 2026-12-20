@@ -10,20 +10,6 @@ bidmachine.io,1,DIRECT
 
 bidmachine.io,466,DIRECT
 
-#AdMob
-
-#Replace the Publisher_ID below with your Admob Publisher ID
-
-google.com, Publisher_ID, DIRECT, f08c47fec0942fa0
-
-#Meta-Audience
-
-#Replace the Business_ID below with your Meta Business ID
-
-facebook.com,Business_ID,RESELLER,c3e20eee3f780d68
-
-#Add other networks if applicable
-
 #Resellers
 
 152media.info, 152M312, RESELLER
@@ -310,7 +296,7 @@ adsinteractive.com,69996,RESELLER
 
 adsinteractive.com,814370,RESELLER
 
-adsphere360.com, 1042770, RESELLER,
+adsphere360.com, 1042770, RESELLER
 
 adswizz.com, 561, RESELLER
 
@@ -891,6 +877,10 @@ bigo.sg, 196, RESELLER
 bigo.sg,1112518,reseller
 
 bigo.sg,1114681,RESELLER
+
+bigo.sg,y0hkbizzwn,DIRECT
+
+bigo.sg,y0hkbizzwn,RESELLER
 
 bizzclick.com, 30, RESELLER, 7e936b1feafdaa61
 
